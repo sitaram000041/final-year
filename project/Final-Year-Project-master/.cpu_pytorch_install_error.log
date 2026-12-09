@@ -1,0 +1,4 @@
+  WARNING: Failed to remove contents in a temporary directory 'C:\Users\phani\miniconda3\Lib\site-packages\~orch'.
+  You can safely remove it manually.
+ERROR: pip's dependency resolver does not currently take into account all the packages that are installed. This behaviour is the source of the following dependency conflicts.
+streamlit 1.48.1 requires pillow<12,>=7.1.0, but you have pillow 12.3.0 which is incompatible.
